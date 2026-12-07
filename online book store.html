@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BookNest - Online Book Store for students. Buy novels, textbooks and exam guides.">
+  <meta name="keywords" content="books, online bookstore, novels, textbooks">
+  <meta name="author" content="BookNest Team">
+  <meta http-equiv="refresh" content="300">
+  <title>BookNest - Online Book Store</title>
+<link rel="stylesheet" href="online book store.css">
+</head>
+<body>
+  <nav id="navbar">
+    <div class="logo">BookNest</div>
+    <ul>
+      <li><a href="#books">Books</a></li>
+      <li><a href="#steps">How It Works</a></li>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="#order">Order</a></li>
+    </ul>
+  </nav>
+  <header class="hero">
+    <h1>Find Your Next Favourite Book</h1>
+    <p>Novels, Textbooks & Exam Guides - Delivered to your door</p>
+    <div class="hero-btns">
+      <a href="#books" class="btn">Browse Books</a>
+      <a href="#order" class="btn alt">Order Now</a>
+    </div>
+  </header>
+  <main>
+    <section class="about" id="about">
+      <div class="about-text">
+        <h2>About BookNest</h2>
+        <p>BookNest is an online book store for students and readers. Order in 2 minutes and get books at your doorstep.</p>
+        <p>Every book comes with free bookmarks, quick delivery and easy returns.</p>
+      </div>
+      <div class="stats">
+        <div>5000+ Books</div>
+        <div>120+ Authors</div>
+        <div>24x7 Support</div>
+      </div>
+    </section>
+    <section id="books">
+      <h2>Popular Books</h2>
+      <div class="books">
+        <article class="book free" data-level="beginner">
+          <h3>HTML & CSS Guide</h3>
+          <p class="desc">Learn web design from scratch with simple examples and practice tasks</p>
+          <ul class="topics"><li>HTML tags</li><li>CSS styling</li><li>Layouts</li></ul>
+          <p class="price">Free</p>
+          <a href="#order" class="btn">Order</a>
+        </article>
+        <article class="book paid" data-level="intermediate">
+          <h3>JavaScript Basics</h3>
+          <p class="desc">Add behaviour to web pages with functions, events and DOM concepts</p>
+          <ul class="topics"><li>Functions</li><li>DOM</li><li>Events</li></ul>
+          <p class="price">&#8377;299</p>
+          <a href="#order" class="btn">Order</a>
+        </article>
+        <article class="book paid featured" data-level="advanced">
+          <h3>Full Stack Mastery</h3>
+          <p class="desc">Build complete web apps with React, Node.js and databases</p>
+          <ul class="topics"><li>React</li><li>Node.js</li><li>Databases</li></ul>
+          <p class="price">&#8377;599</p>
+          <p>Most Popular</p>
+          <a href="#order" class="btn">Order</a>
+        </article>
+        <article class="book paid small" data-level="beginner">
+          <h3>Python for Kids</h3>
+          <p class="desc">Fun coding book for beginners with cartoons and small projects</p>
+          <ul class="topics"><li>Basics</li><li>Games</li><li>Projects</li></ul>
+          <p class="price">&#8377;199</p>
+          <a href="#order" class="btn">Order</a>
+        </article>
+      </div>
+      <div class="cta"><a href="#plans" class="btn">See Plans</a></div>
+    </section>
+    <section id="steps">
+      <h2>How It Works</h2>
+      <div class="steps">
+        <div class="step"><span class="num">1</span><p>Choose a book</p></div>
+        <div class="step"><span class="num">2</span><p>Pay online</p></div>
+        <div class="step"><span class="num">3</span><p>Get delivery</p></div>
+      </div>
+    </section>
+    <section id="syllabus">
+      <h2>Top Categories</h2>
+      <div class="syllabus">
+        <ol>
+          <li>Week 1: Novels & Stories</li>
+          <li>Week 2: School Textbooks</li>
+          <li>Week 3: Competitive Exam Books</li>
+          <li>Week 4: Coding & Tech Books</li>
+          <li>Week 5: Biographies</li>
+          <li>Week 6: Comics & Kids Books</li>
+        </ol>
+      </div>
+    </section>
+    <section id="offers">
+      <h2>Today's Offers</h2>
+      <ul class="offers">
+        <li id="mega" class="offer">Mega Offer: 50% off on all books this Friday</li>
+        <li class="offer">Student Offer: show your college ID for 20% off</li>
+        <li class="offer expired">Festival Offer: ended last month</li>
+        <li class="offer new">New Offer: free bookmarks with every order</li>
+      </ul>
+    </section>
+    <section id="fees">
+      <h2>Book Prices</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Book</th><th>Pages</th><th>Price</th></tr></thead>
+          <tbody>
+            <tr><td>HTML & CSS Guide</td><td>180 pages</td><td>Free</td></tr>
+            <tr><td>JavaScript Basics</td><td>240 pages</td><td>&#8377;299</td></tr>
+            <tr><td>Full Stack Mastery</td><td>420 pages</td><td>&#8377;599</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="materials">
+      <h2>Free Sample PDFs</h2><br>
+      <ul class="materials">
+        <li><a href="sample.pdf">Sample Chapter PDF</a></li>
+        <li><a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a></li>
+        <li><a href="mailto:help@booknest.example">Email Help Desk</a></li>
+      </ul>
+    </section>
+    <section id="points">
+      <h2>Delivery Areas</h2>
+      <div class="points">
+        <div class="chip">Benz Circle</div>
+        <div class="chip">Railway Station</div>
+        <div class="chip">Bus Stand</div>
+        <div class="chip">Nuzvid</div>
+        <div class="chip">Bhavanipuram</div>
+        <div class="chip">MG Road</div>
+      </div>
+    </section>
+    <section id="tips">
+      <h2>Reading Tips</h2>
+      <div class="tips">
+        <div>Tip 1: Read 20 minutes daily</div>
+        <div>Tip 2: Take notes while reading</div>
+        <div>Tip 3: Revise with friends</div>
+      </div>
+    </section>
+    <section id="plans">
+      <h2>Membership Plans</h2>
+      <div class="plans">
+        <div class="plan fixed">Basic<br>Does not shrink</div>
+        <div class="plan">Premium<br>Shrinks to fit</div>
+        <div class="plan">Student<br>Shrinks to fit</div>
+      </div>
+    </section>
+    <section id="order">
+      <h2>Order a Book</h2>
+      <form action="#" method="post">
+        <div class="field"><label for="name">Full Name</label><input type="text" id="name" placeholder="Enter your name" required></div>
+        <div class="field"><label for="email">Email</label><input type="email" id="email" placeholder="you@example.com" required></div>
+        <div class="field"><label for="sid">Student ID</label><input type="text" id="sid" value="Auto-generated" disabled></div>
+        <div class="field"><label for="bike">Book</label><select id="bike"><option>HTML & CSS Guide</option><option>JavaScript Basics</option><option>Full Stack Mastery</option><option>Python for Kids</option></select></div>
+        <div class="field"><input type="checkbox" id="t1" checked><label for="t1">Cash on Delivery</label></div>
+        <button type="submit">Confirm Order</button>
+      </form>
+    </section>
+  </main>
+  <footer id="contact">
+    <p>BookNest Online Store, Vijayawada</p>
+    <p>Phone: 0866-1234567</p>
+    <p>&copy; 2026 BookNest</p>
+  </footer>
+</body>
+</html>
